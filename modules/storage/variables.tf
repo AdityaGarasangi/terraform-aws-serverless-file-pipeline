@@ -4,6 +4,7 @@ variable "bucket_name" {
 
 variable "kms_key_arn" {
   type = string
+  default = "null"
 }
 
 variable "dynamodb_table01_name" {
