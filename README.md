@@ -17,6 +17,7 @@ terraform/
     ├── storage/     # Added in storage commit: S3 bucket, encryption, lifecycle, DynamoDB table
     ├── messaging/   # Planned: SQS queue, DLQ, queue policy
     └── processor/   # Planned: Lambda, IAM, logs, event mapping
+```
 
 ### Built
 1. Initial Scaffold
