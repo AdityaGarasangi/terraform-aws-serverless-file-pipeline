@@ -3,7 +3,7 @@ variable "bucket_name" {
 }
 
 variable "kms_key_arn" {
-  type = string
+  type    = string
   default = "null"
 }
 
