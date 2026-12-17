@@ -15,6 +15,13 @@ resource "aws_s3_bucket_public_access_block" "s3storage01-acl" {
   restrict_public_buckets = true
 }
 
+resource "aws_s3_bucket_policy" "s3storage01-tls-only" {
+    bucket = aws_s3_bucket.s3storage01.id
+    policy = data.aws_iam_policy_document.s3_tls_only
+
+    depends_on = [ aws_s3_bucket_public_access_block.s3storage01-acl ]
+}
+
 resource "aws_s3_bucket_versioning" "s3storage01-versioning" {
   bucket = aws_s3_bucket.s3storage01.id
 
