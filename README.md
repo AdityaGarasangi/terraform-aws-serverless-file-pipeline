@@ -19,11 +19,12 @@ terraform/
     └── processor/   # Planned: Lambda, IAM, logs, event mapping
 ```
 
-### Built
+## Built
+
 1. Initial Scaffold
     - Set up the root Terraform layout, .gitignore, and base project structure.
-
 
 2. module.storage
     - Added S3 bucket with public access block, versioning, KMS/SSE encryption, and lifecycle rules.
     - Added pay-per-request DynamoDB table with point-in-time recovery enabled and module outputs.
+    - Added S3 bucket TLS-only policy.
