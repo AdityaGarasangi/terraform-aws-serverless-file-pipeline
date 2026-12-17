@@ -1,0 +1,1 @@
+Terraform project for a serverless file-processing pipeline built around S3, DynamoDB, SQS, and Lambda.
